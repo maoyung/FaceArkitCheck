@@ -1,0 +1,23 @@
+{
+  "FileVersion": 3,
+  "Version": 2,
+  "VersionName": "1.1.0",
+  "FriendlyName": "FaceCap ARKit 52 Inspector",
+  "Description": "Default-off ARKit 52 inspector with per-actor routing, editable target list and automatic restore.",
+  "Category": "Animation",
+  "CanContainContent": false,
+  "Modules": [
+    {
+      "Name": "FaceCapBlendshapeInspector",
+      "Type": "Editor",
+      "LoadingPhase": "PostEngineInit"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "LiveLink",
+      "Enabled": true
+    }
+  ],
+  "EnabledByDefault": true
+}
