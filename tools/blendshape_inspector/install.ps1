@@ -1,7 +1,7 @@
 param([Parameter(Mandatory)][string]$ProjectPlugins,[string]$EngineRoot='C:\Program Files\Epic Games\UE_5.6')
 $ErrorActionPreference='Stop'
 $repoRoot=(Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
-$sourcePlugin=Join-Path $repoRoot 'unreal/FaceCapBlendshapeInspector'
+$sourcePlugin=Join-Path $repoRoot 'Plugins/FaceCapBlendshapeInspector'
 $buildPlugin=Join-Path $repoRoot '.build/Compiled/FaceCapBlendshapeInspector'
 $destination=Join-Path ([IO.Path]::GetFullPath($ProjectPlugins)) 'FaceCapBlendshapeInspector'
 if([IO.Path]::GetFileName($destination) -ne 'FaceCapBlendshapeInspector'){throw 'Unexpected target'}

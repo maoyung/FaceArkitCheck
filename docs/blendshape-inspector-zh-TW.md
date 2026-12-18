@@ -39,7 +39,7 @@ py D:/___/FaceArkitCheck/tools/blendshape_inspector/open_in_ue.py
 
 ## 安裝與來源
 
-來源：`unreal/FaceCapBlendshapeInspector/`。這個插件只有 Editor 模組，不隨遊戲打包。
+來源：`Plugins/FaceCapBlendshapeInspector/`。這個插件只有 Editor 模組，不隨遊戲打包。
 
 ```powershell
 & D:/___/FaceArkitCheck/tools/blendshape_inspector/install.ps1 -ProjectPlugins $env:UE_PROJECT_PLUGINS

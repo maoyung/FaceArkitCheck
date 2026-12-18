@@ -1,0 +1,9 @@
+{
+ "FileVersion": 3,
+ "EngineAssociation": "5.6",
+ "Plugins": [
+  {"Name":"LiveLink","Enabled":true},
+  {"Name":"FaceCapBlendshapeInspector","Enabled":true},
+  {"Name":"PythonScriptPlugin","Enabled":true}
+ ]
+}

@@ -2,3 +2,9 @@
 **/Binaries/
 **/Intermediate/
 __pycache__/
+/Saved/
+/DerivedDataCache/
+/.vs/
+*.sln
+/Content/Developers/
+/Content/Collections/
