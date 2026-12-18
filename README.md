@@ -1,5 +1,12 @@
 # FaceCap ARKit 52 Inspector
 
+## Windows 安裝包
+
+- [UE 5.8.3 · Win64](https://github.com/maoyung/FaceArkitCheck/raw/main/dist/FaceCap-ARKit52-1.1.0-UE5.8.3-Win64.zip)
+- [UE 5.6.1 · Win64](https://github.com/maoyung/FaceArkitCheck/raw/main/dist/FaceCap-ARKit52-1.1.0-UE5.6.1-Win64.zip)
+
+關閉目標專案，完整解壓對應版本的 ZIP，雙擊 Install.cmd 選取 .uproject。重新開啟 UE 後從 Tools → FaceCap ARKit 52 表情檢視 進入。若已有同名外掛，請先移到專案外備份。開發專案本身已包含外掛原始碼，請依下方「本機即時測試」操作。
+
 獨立開發版，基準為 1.1.0，Windows x64、UE 5.6.1。使用者安裝包在 dist，操作見 [使用說明](docs/blendshape-inspector-zh-TW.md)。
 
 ## 從原始碼建置
